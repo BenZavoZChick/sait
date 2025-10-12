@@ -14,8 +14,8 @@
         body {
             font-family: 'Arial', sans-serif;
             line-height: 1.6;
-            background-color: #664160;
-            color: #333;
+            background-color: #8b6e0e;
+            color: #000000;
         }
 
         .container {
@@ -25,8 +25,8 @@
         }
 
         header {
-            background: linear-gradient(135deg, #d1ce0a 0%, #a84808 100%);
-            color: rgb(255, 255, 255);
+            background: linear-gradient(135deg, #e4741a 0%, #1d1815 100%);
+            color: rgb(187, 187, 187);
             padding: 2rem 0;
             text-align: center;
             margin-bottom: 2rem;
@@ -45,10 +45,10 @@
         }
 
         .achievement-form {
-            background: rgb(163, 125, 20);
+            background: rgb(122, 97, 26);
             padding: 2rem;
             border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 2px 5px rgba(255, 0, 0, 0.1);
             margin-bottom: 2rem;
         }
 
@@ -65,7 +65,7 @@
         input, textarea, select {
             width: 100%;
             padding: 0.8rem;
-            border: 1px solid #ffffff;
+            border: 1px solid #000000;
             border-radius: 5px;
             font-size: 1rem;
         }
@@ -77,7 +77,7 @@
 
         button {
             background: #408824;
-            color: white;
+            color: rgb(0, 0, 0);
             padding: 0.8rem 2rem;
             border: none;
             border-radius: 5px;
@@ -111,13 +111,13 @@
 
         .achievement-title {
             font-size: 1.3rem;
-            color: #ce3030;
+            color: #000000;
             margin-bottom: 0.5rem;
         }
 
         .achievement-category {
             display: inline-block;
-            background: #d1d1d1;
+            background: hsl(0, 0%, 69%);
             padding: 0.3rem 0.8rem;
             border-radius: 20px;
             font-size: 0.9rem;
@@ -135,7 +135,7 @@
         }
 
         .delete-btn {
-            background: #be1313;
+            background: #57c418;
             padding: 0.5rem 1rem;
             font-size: 0.9rem;
         }
@@ -184,7 +184,7 @@
         }
 
         .stat-label {
-            color: #a1a1a1;
+            color: #2592d1;
         }
     </style>
 </head>
@@ -264,7 +264,7 @@
                 <input type="month" id="filterMonth">
                 
                 <button onclick="filterAchievements()">Применить фильтры</button>
-                <button onclick="clearFilters()" style="background: #6c757d;">Сбросить</button>
+                <button onclick="clearFilters()" style="background: hwb(61 9% 36%);">Сбросить</button>
             </div>
         </section>
 
